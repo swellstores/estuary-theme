@@ -77,9 +77,9 @@
       "type": "image_note",
       "props": {
         "eyebrow": "",
-        "heading": "Seen up close",
-        "text": "Good things look better in daylight. Take your time with every detail, then make it yours.",
-        "link_label": "Our story",
+        "heading": "Our story",
+        "text": "Learn more about who we are and what we make.",
+        "link_label": "Read more",
         "link_href": "/pages/about",
         "side": "right",
         "note_tone": "page",
