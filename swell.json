@@ -4,6 +4,7 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "An image-led storefront where large photographs carry every page",
+  "repository_url": "https://github.com/swellstores/estuary-theme",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
