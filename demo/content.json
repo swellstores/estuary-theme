@@ -3009,18 +3009,6 @@
     },
     {
       "groups": [
-        "header"
-      ],
-      "sections": {
-        "announcement": {
-          "text": "Free shipping on orders over $150 to the US and Canada",
-          "link_label": "Shipping & returns",
-          "link_href": "/pages/shipping-returns"
-        }
-      }
-    },
-    {
-      "groups": [
         "footer"
       ],
       "sections": {
