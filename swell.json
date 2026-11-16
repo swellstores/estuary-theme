@@ -14,8 +14,7 @@
     "listing": {
       "industries": [],
       "styles": [
-        "editorial",
-        "bold"
+        "editorial"
       ],
       "features": [
         "filters",
@@ -26,7 +25,7 @@
         "few",
         "some"
       ],
-      "best_for": "Brands with strong photography: apparel, outdoor, home, travel and lifestyle goods"
+      "best_for": "Any store with strong photography that it wants to show large"
     }
   }
 }

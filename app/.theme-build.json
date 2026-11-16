@@ -4,10 +4,10 @@
   "theme": "../../theme-photo",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
-    "DESCRIPTION.md": "d9ab2025704d40ed67f4eab29235d76acefedc83ef0087b8c802e476ecf77ec0",
+    "DESCRIPTION.md": "958a177faff2ecbcba34699951914d7bcdf2fe9c6e03ddfb1168b966ed2cb852",
     "assets/preview-mobile.png": "c510480c5a94ee7b004213771f8b5860fcb6335cf9e891f0473afbf1c66266a2",
     "assets/preview.png": "07bef4001472d2326aeeca59d6b4c07b9cfeebd3525a407a796f598a3ecdce36",
-    "swell.json": "468c753f90b4b88acc966a0adba99c99cba42b7dbc7cd15c00781bb449df90ba",
+    "swell.json": "40ceb15e441f119a6216ad1d83bd716a765661bfb715fe7a49f58ffc07f586f9",
     "theme/blocks/collection_card.tsx": "2ca11a8f3a591fc835abc5ade4396b13cc8202908d0b8bff1d862df40d643f5f",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
     "theme/blocks/link_column.tsx": "3d3bec86078dcf702fc8368d0ac8f1941217064b09350e060946e2dc6f04e8a8",
