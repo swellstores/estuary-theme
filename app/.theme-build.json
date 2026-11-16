@@ -1,9 +1,10 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../theme-core",
+  "core": "../../wave/theme-core",
   "theme": "../../theme-photo",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
+    ".swellrc": "90d5724184aaff3c15ddf4a978a105b1c3b7d5791c8521d937e79ca8e147aeb2",
     "DESCRIPTION.md": "958a177faff2ecbcba34699951914d7bcdf2fe9c6e03ddfb1168b966ed2cb852",
     "assets/preview-mobile.png": "c510480c5a94ee7b004213771f8b5860fcb6335cf9e891f0473afbf1c66266a2",
     "assets/preview.png": "07bef4001472d2326aeeca59d6b4c07b9cfeebd3525a407a796f598a3ecdce36",
