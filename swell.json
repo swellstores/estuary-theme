@@ -1,0 +1,32 @@
+{
+  "id": "estuary",
+  "name": "Estuary",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "An image-led storefront where large photographs carry every page",
+  "price": 0,
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [],
+      "styles": [
+        "editorial",
+        "bold"
+      ],
+      "features": [
+        "filters",
+        "quick_add",
+        "subscriptions"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Brands with strong photography: apparel, outdoor, home, travel and lifestyle goods"
+    }
+  }
+}
