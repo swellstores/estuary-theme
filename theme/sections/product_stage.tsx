@@ -65,7 +65,7 @@ export const styles = `
 & .ps-photos li:first-child:nth-last-child(odd) .ps-photo{aspect-ratio:3/2}
 & .ps-panel{position:sticky;top:calc(var(--uk-header-sticky,0px) + 24px);margin-top:calc(-1 * clamp(120px,16vw,240px));padding:clamp(24px,3vw,40px);background:var(--uk-color-surface);border-top:2px solid var(--uk-color-accent);z-index:1}
 & .ps-panel [data-block]:empty{display:none}
-& .ps-panel [data-block-type="product_title"]>.uk-heading{margin:0!important;font-family:var(--uk-font-heading);font-size:var(--uk-heading-lg);font-weight:500;line-height:1.04;letter-spacing:-.02em;color:var(--uk-color-heading);text-wrap:wrap}
+& .ps-panel [data-block-type="product_title"]>.uk-heading{margin:0;font-family:var(--uk-font-heading);font-size:var(--uk-heading-lg);font-weight:500;line-height:1.04;letter-spacing:-.02em;color:var(--uk-color-heading);text-wrap:wrap}
 & .ps-panel .uk-product-rating{margin:var(--uk-space-2) 0 0}
 & .ps-panel [data-block-type="product_rating"] .uk-stars{gap:2px;color:var(--uk-color-highlight)}
 & .ps-panel [data-block-type="product_rating"] .uk-stars>svg{stroke:none}
