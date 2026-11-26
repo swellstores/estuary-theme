@@ -42,6 +42,12 @@ export const schema = {
       { type: 'product_description' }, { type: 'bundle_items' }, { type: 'product_specs' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'product_quantity', when: { show_quantity: 'hide' }, hide: true },
+      { block: 'product_specs', when: { show_attributes: 'hide' }, hide: true },
+      { block: 'pairs_with', props: { products: 'pairs' } },
+      { add: 'collapsible_row', items: 'extras', props: { title: 'label', text: 'detail' }, set: { open: 'closed' }, after: 'product_specs' },
+    ],
   },
 } as const;
 
@@ -60,11 +66,12 @@ export const styles = `
 & .ps-panel{position:sticky;top:calc(var(--uk-header-sticky,0px) + 24px);margin-top:calc(-1 * clamp(120px,16vw,240px));padding:clamp(24px,3vw,40px);background:var(--uk-color-surface);border-top:2px solid var(--uk-color-accent);z-index:1}
 & .ps-panel [data-block]:empty{display:none}
 & .ps-panel [data-block-type="product_title"]>.uk-heading{margin:0!important;font-family:var(--uk-font-heading);font-size:var(--uk-heading-lg);font-weight:500;line-height:1.04;letter-spacing:-.02em;color:var(--uk-color-heading);text-wrap:wrap}
-& .ps-panel [data-block-type="product_rating"]>p{margin:var(--uk-space-2) 0 0!important}
+& .ps-panel .uk-product-rating{margin:var(--uk-space-2) 0 0}
 & .ps-panel [data-block-type="product_rating"] .uk-stars{gap:2px;color:var(--uk-color-highlight)}
 & .ps-panel [data-block-type="product_rating"] .uk-stars>svg{stroke:none}
 & .ps-panel [data-block-type="product_rating"] .uk-stars>svg[fill="none"]{display:none}
-& .ps-panel :is([data-block-type="pairs_with"],[data-block-type="bundle_items"]) h2{margin:0 0 var(--uk-space-3)!important;font-size:var(--uk-text-xs)!important;font-weight:600!important;letter-spacing:.16em;text-transform:uppercase;color:var(--uk-color-text-muted)!important}
+& .ps-panel :is(.uk-pairs-heading,[data-block-type="bundle_items"] h2){margin:0 0 var(--uk-space-3);font-size:var(--uk-text-xs);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--uk-color-text-muted)}
+& .ps-panel [data-block-type="bundle_items"] h2{margin:0 0 var(--uk-space-3)!important;font-size:var(--uk-text-xs)!important;font-weight:600!important;color:var(--uk-color-text-muted)!important}
 & .ps-panel [data-block-type="product_specs"]>dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important}
 & .ps-panel [data-block-type="product_specs"] dt{letter-spacing:.12em;text-transform:uppercase}
 & .ps-panel .uk-product-rows{border-top:0}
