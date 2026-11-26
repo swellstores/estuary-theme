@@ -70,10 +70,9 @@ export const styles = `
 & .ps-panel [data-block-type="product_rating"] .uk-stars{gap:2px;color:var(--uk-color-highlight)}
 & .ps-panel [data-block-type="product_rating"] .uk-stars>svg{stroke:none}
 & .ps-panel [data-block-type="product_rating"] .uk-stars>svg[fill="none"]{display:none}
-& .ps-panel :is(.uk-pairs-heading,[data-block-type="bundle_items"] h2){margin:0 0 var(--uk-space-3);font-size:var(--uk-text-xs);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--uk-color-text-muted)}
-& .ps-panel [data-block-type="bundle_items"] h2{margin:0 0 var(--uk-space-3)!important;font-size:var(--uk-text-xs)!important;font-weight:600!important;color:var(--uk-color-text-muted)!important}
-& .ps-panel [data-block-type="product_specs"]>dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important}
-& .ps-panel [data-block-type="product_specs"] dt{letter-spacing:.12em;text-transform:uppercase}
+& .ps-panel :is(.uk-pairs-heading,.uk-bundle-heading){margin:0 0 var(--uk-space-3);font-size:var(--uk-text-xs);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--uk-color-text-muted)}
+& .ps-panel .uk-specs{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+& .ps-panel .uk-spec-name{letter-spacing:.12em;text-transform:uppercase}
 & .ps-panel .uk-product-rows{border-top:0}
 @media (max-width:900px){
 & .ps-stage,& .ps--medium .ps-stage{height:auto;aspect-ratio:4/5}
