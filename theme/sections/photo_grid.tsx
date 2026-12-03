@@ -77,6 +77,7 @@ export const styles = `
 & .pg-name,& .pg-item--lead .pg-name{font-size:var(--uk-text-sm);font-family:inherit;font-weight:600}
 & .pg-price{font-size:var(--uk-text-xs)}
 }
+@media (hover:none){& .pg-alt{display:none}}
 `;
 
 const shapeOf = (v?: string) => (v === 'tall' ? '2 / 3' : v === 'square' ? '1 / 1' : '4 / 5');

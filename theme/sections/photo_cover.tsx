@@ -94,8 +94,9 @@ export default function PhotoCover(p: Props) {
   const credit = p.caption ? <span>{p.caption}</span> : product && !own ? <a href={product.url}>{product.name}</a> : null;
   return (
     <section className="pc" data-h={h} data-at={at}>
-      {tall ? <div className="uk-media pc-shot pc-shot--phone"><Image image={tall} sizes="100vw" priority /></div> : null}
-      <div className="uk-media pc-shot pc-shot--wide">{shot ? <Image image={shot} sizes="100vw" priority /> : <svg viewBox="0 0 16 9" aria-hidden="true" />}</div>
+      {/* media: with a phone photo, each photo's screens (the styles hide the other there), so each screen loads only its own */}
+      {tall ? <div className="uk-media pc-shot pc-shot--phone"><Image image={tall} sizes="100vw" media="(max-width: 900px)" priority /></div> : null}
+      <div className="uk-media pc-shot pc-shot--wide">{shot ? <Image image={shot} sizes="100vw" media={tall ? 'not all and (max-width: 900px)' : undefined} priority /> : <svg viewBox="0 0 16 9" aria-hidden="true" />}</div>
       <div className="pc-veil" style={{ background: shade }} />
       <div className="pc-over" style={{ ...sectionColours({ text_colour: p.text_colour, accent_colour: p.accent_colour }) }}>
         <Container>
